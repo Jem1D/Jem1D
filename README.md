@@ -1,8 +1,8 @@
 # Hey, I'm Jemil
 
-I'm a CS grad student at ASU (4.0 GPA, graduating May 2026) who's been building things across AI, XR, and cloud for the past few years. I like working on problems that are a bit messy — streaming pipelines, LLM agents, VR experiences, full-stack apps. I care about shipping things that actually work.
+I am a CS grad student at ASU (4.0 GPA, graduating May 2026) who's been building things across AI, XR, and cloud for the past few years. I like working on problems that are a bit messy — streaming pipelines, LLM agents, VR experiences, full-stack apps. I care about shipping things that actually work.
 
-Currently interning at **Mesh Labs @ ASU** as an XR Developer, building networking systems for Meta Quest headsets. Before that I've done stints in data engineering, healthcare APIs, and web dev.
+Currently interning at **Mesh Labs @ ASU** as an XR Developer, building networking systems for Meta Quest headsets. Before that I have done stints in data engineering, healthcare APIs, and web dev.
 
 ---
 
@@ -72,14 +72,13 @@ End-to-end weather forecast ETL that extracts 5-day forecast data at 3-hour inte
 
 ## What I'm working on now
 
-- XR networking platform at Mesh Labs — UDP discovery, lobby sessions, large media streaming on LAN between Meta Quest headsets
-- Medical simulation with real-time student performance tracking for triage scoring
+- Building Sequoia Automation, an edge to cloud building automation platform that connects OPC UA devices, streams live telemetry, and supports dashboards for equipment monitoring.
 - Always tinkering with LLM agents and RAG systems on the side
 
 
 ## Let's connect
 
-I'm actively looking for **new grad / entry-level roles** in software engineering, AI/ML, or full-stack development. If you're building something interesting, I'd love to hear about it.
+I am actively looking for **new grad / entry-level roles** in software engineering, AI/ML, or full-stack development. If you're building something interesting, I'd love to hear about it.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jemildharia-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/jemildharia)
 [![Portfolio](https://img.shields.io/badge/Portfolio-jemil--portfolio.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://jemil-portfolio.vercel.app)
